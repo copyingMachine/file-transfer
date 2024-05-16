@@ -9,12 +9,19 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@ant-design/icons-vue": "^6.1.0",
     "ant-design-vue": "^4.1.2",
-    "vue": "^3.4.19"
+    "uuid": "^9.0.1",
+    "vue": "^3.4.19",
+    "vuedraggable": "4.0.1"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.0.4",
+    "less": "^4.2.0",
     "multiparty": "^4.2.3",
+    "unocss": "^0.59.0",
+    "unplugin-auto-import": "^0.10.3",
+    "unplugin-vue-components": "^0.21.2",
     "vite": "^5.1.4"
   }
 }
